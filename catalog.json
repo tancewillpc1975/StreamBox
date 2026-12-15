@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:29",
+  "updated_at": "2026-12-15 10:15",
   "movies": {
     "trending": [
       {
@@ -7,19 +7,19 @@
         "media_type": "movie",
         "title": "Avengers: Doomsday",
         "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-        "rating": 7.7,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "rating": 7.6,
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-        "release_date": "2026-12-15",
+        "release_date": "2026-12-16",
         "stream_url": null
       },
       {
         "id": 1170608,
         "media_type": "movie",
         "title": "Dune: Part Three",
-        "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-        "rating": 5.5,
+        "rating": 5.7,
         "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
         "release_date": "2026-12-15",
         "stream_url": null
@@ -28,10 +28,21 @@
         "id": 1515392,
         "media_type": "movie",
         "title": "Bad Day",
-        "poster": "https://image.tmdb.org/t/p/w500/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-        "rating": 6.2,
+        "rating": 6.1,
         "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+        "release_date": "2026-12-11",
+        "stream_url": null
+      },
+      {
+        "id": 1623160,
+        "media_type": "movie",
+        "title": "Proxies",
+        "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+        "rating": 8.025,
+        "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
         "release_date": "2026-12-11",
         "stream_url": null
       },
@@ -41,7 +52,7 @@
         "title": "Clayface",
         "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-        "rating": 7.709,
+        "rating": 7.7,
         "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
         "release_date": "2026-10-19",
         "stream_url": null
@@ -52,31 +63,20 @@
         "title": "Wildwood",
         "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-        "rating": 8.286,
+        "rating": 8.282,
         "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
         "release_date": "2026-10-22",
         "stream_url": null
       },
       {
-        "id": 1623160,
+        "id": 1286656,
         "media_type": "movie",
-        "title": "Proxies",
-        "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-        "rating": 7.995,
-        "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-        "release_date": "2026-12-11",
-        "stream_url": null
-      },
-      {
-        "id": 969681,
-        "media_type": "movie",
-        "title": "Spider-Man: Brand New Day",
-        "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-        "rating": 8.422,
-        "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-        "release_date": "2026-07-29",
+        "title": "I Play Rocky",
+        "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+        "rating": 8.3,
+        "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+        "release_date": "2026-11-06",
         "stream_url": null
       },
       {
@@ -85,9 +85,20 @@
         "title": "How to Rob a Bank",
         "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-        "rating": 6.644,
+        "rating": 6.691,
         "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
         "release_date": "2026-11-10",
+        "stream_url": null
+      },
+      {
+        "id": 969681,
+        "media_type": "movie",
+        "title": "Spider-Man: Brand New Day",
+        "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+        "rating": 8.4,
+        "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+        "release_date": "2026-07-29",
         "stream_url": null
       },
       {
@@ -96,9 +107,20 @@
         "title": "The Odyssey",
         "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
-        "rating": 8.0,
+        "rating": 8.047,
         "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
         "release_date": "2026-07-15",
+        "stream_url": null
+      },
+      {
+        "id": 1381273,
+        "media_type": "movie",
+        "title": "Paper Tiger",
+        "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+        "rating": 7.0,
+        "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+        "release_date": "2026-11-13",
         "stream_url": null
       },
       {
@@ -107,31 +129,20 @@
         "title": "Batman: Knightfall Part 2: Knightquest",
         "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-        "rating": 0.0,
+        "rating": 8.3,
         "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
         "release_date": "2026-12-15",
         "stream_url": null
       },
       {
-        "id": 1300968,
+        "id": 1625106,
         "media_type": "movie",
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-        "rating": 7.606,
-        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-        "release_date": "2026-11-18",
-        "stream_url": null
-      },
-      {
-        "id": 1137888,
-        "media_type": "movie",
-        "title": "The Man with the Bag",
-        "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-        "rating": 6.557,
-        "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-        "release_date": "2026-12-02",
+        "title": "Permafrost",
+        "poster": "https://image.tmdb.org/t/p/w500/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+        "rating": 6.7,
+        "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+        "release_date": "2026-12-10",
         "stream_url": null
       },
       {
@@ -140,31 +151,20 @@
         "title": "Klara and the Sun",
         "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
-        "rating": 6.106,
+        "rating": 6.1,
         "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
         "release_date": "2026-10-21",
         "stream_url": null
       },
       {
-        "id": 1625106,
+        "id": 1137888,
         "media_type": "movie",
-        "title": "Permafrost",
-        "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-        "rating": 6.71,
-        "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
-        "release_date": "2026-12-10",
-        "stream_url": null
-      },
-      {
-        "id": 1423191,
-        "media_type": "movie",
-        "title": "Resident Evil",
-        "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-        "rating": 7.524,
-        "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-        "release_date": "2026-09-16",
+        "title": "The Man with the Bag",
+        "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+        "rating": 6.563,
+        "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+        "release_date": "2026-12-02",
         "stream_url": null
       },
       {
@@ -179,14 +179,25 @@
         "stream_url": null
       },
       {
-        "id": 1248832,
+        "id": 1423191,
         "media_type": "movie",
-        "title": "Digger",
-        "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-        "rating": 7.463,
-        "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-        "release_date": "2026-09-28",
+        "title": "Resident Evil",
+        "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+        "rating": 7.5,
+        "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+        "release_date": "2026-09-16",
+        "stream_url": null
+      },
+      {
+        "id": 1300968,
+        "media_type": "movie",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+        "rating": 7.607,
+        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+        "release_date": "2026-11-18",
         "stream_url": null
       },
       {
@@ -194,32 +205,21 @@
         "media_type": "movie",
         "title": "Sonic the Hedgehog 4",
         "poster": "https://image.tmdb.org/t/p/w500/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/3BLIPBmB2sOozlFN5rBBgXSvZ3P.jpg",
         "rating": 0.0,
         "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
         "release_date": "2027-03-11",
         "stream_url": null
       },
       {
-        "id": 1153576,
+        "id": 1248832,
         "media_type": "movie",
-        "title": "Street Fighter",
-        "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg",
-        "rating": 6.5,
-        "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-        "release_date": "2026-10-13",
-        "stream_url": null
-      },
-      {
-        "id": 1379537,
-        "media_type": "movie",
-        "title": "The Gallerist",
-        "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
-        "rating": 6.179,
-        "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
-        "release_date": "2026-12-04",
+        "title": "Digger",
+        "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+        "rating": 7.5,
+        "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+        "release_date": "2026-09-28",
         "stream_url": null
       }
     ],
@@ -230,7 +230,7 @@
         "title": "Recep Ivedik 8 - Part 1: On Tab",
         "poster": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
-        "rating": 4.7,
+        "rating": 5.143,
         "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
         "release_date": "2026-12-11",
         "stream_url": null
@@ -240,21 +240,21 @@
         "media_type": "movie",
         "title": "Avengers: Doomsday",
         "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-        "rating": 8.0,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "rating": 7.9,
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
         "release_date": "2026-12-15",
         "stream_url": null
       },
       {
-        "id": 1301248,
+        "id": 1170608,
         "media_type": "movie",
-        "title": "Between 2 Families",
-        "poster": "https://image.tmdb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
-        "rating": 6.8,
-        "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-        "release_date": "2026-12-03",
+        "title": "Dune: Part Three",
+        "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+        "rating": 5.6,
+        "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+        "release_date": "2026-12-15",
         "stream_url": null
       },
       {
@@ -263,7 +263,7 @@
         "title": "Clayface",
         "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-        "rating": 7.705,
+        "rating": 7.717,
         "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
         "release_date": "2026-10-19",
         "stream_url": null
@@ -284,21 +284,32 @@
         "media_type": "movie",
         "title": "Spider-Man: Brand New Day",
         "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-        "rating": 8.422,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+        "rating": 8.4,
         "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
         "release_date": "2026-07-29",
         "stream_url": null
       },
       {
-        "id": 1481600,
+        "id": 1515392,
         "media_type": "movie",
-        "title": "Operation Kabul",
-        "poster": "https://image.tmdb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
-        "rating": 6.955,
-        "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
-        "release_date": "2025-11-20",
+        "title": "Bad Day",
+        "poster": "https://image.tmdb.org/t/p/w500/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+        "rating": 6.1,
+        "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+        "release_date": "2026-12-11",
+        "stream_url": null
+      },
+      {
+        "id": 1301248,
+        "media_type": "movie",
+        "title": "Between 2 Families",
+        "poster": "https://image.tmdb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+        "rating": 6.909,
+        "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+        "release_date": "2026-12-03",
         "stream_url": null
       },
       {
@@ -313,36 +324,14 @@
         "stream_url": null
       },
       {
-        "id": 1515392,
+        "id": 1481600,
         "media_type": "movie",
-        "title": "Bad Day",
-        "poster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-        "rating": 6.194,
-        "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-        "release_date": "2026-12-11",
-        "stream_url": null
-      },
-      {
-        "id": 1170608,
-        "media_type": "movie",
-        "title": "Dune: Part Three",
-        "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-        "rating": 5.6,
-        "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-        "release_date": "2026-12-15",
-        "stream_url": null
-      },
-      {
-        "id": 1402181,
-        "media_type": "movie",
-        "title": "Scene",
-        "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-        "rating": 7.581,
-        "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-        "release_date": "2026-11-05",
+        "title": "Operation Kabul",
+        "poster": "https://image.tmdb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
+        "rating": 6.8,
+        "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+        "release_date": "2025-11-20",
         "stream_url": null
       },
       {
@@ -351,20 +340,9 @@
         "title": "How to Rob a Bank",
         "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-        "rating": 6.639,
+        "rating": 6.668,
         "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
         "release_date": "2026-11-10",
-        "stream_url": null
-      },
-      {
-        "id": 771,
-        "media_type": "movie",
-        "title": "Home Alone",
-        "poster": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-        "rating": 7.48,
-        "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
-        "release_date": "1990-11-16",
         "stream_url": null
       },
       {
@@ -373,9 +351,20 @@
         "title": "Wildwood",
         "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-        "rating": 8.29,
-        "overview": "After her baby brother is abducted by a murder of crows, a headstrong teenager and her unlikely companion must risk everything by entering a darkly magical forest teeming with talking animals, bandits, and powerful forces to bring him home.",
+        "rating": 8.28,
+        "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
         "release_date": "2026-10-22",
+        "stream_url": null
+      },
+      {
+        "id": 771,
+        "media_type": "movie",
+        "title": "Home Alone",
+        "poster": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+        "rating": 7.5,
+        "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+        "release_date": "1990-11-16",
         "stream_url": null
       },
       {
@@ -384,9 +373,20 @@
         "title": "The Man with the Bag",
         "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-        "rating": 6.559,
+        "rating": 6.567,
         "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
         "release_date": "2026-12-02",
+        "stream_url": null
+      },
+      {
+        "id": 1402181,
+        "media_type": "movie",
+        "title": "Scene",
+        "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+        "rating": 7.6,
+        "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+        "release_date": "2026-11-05",
         "stream_url": null
       },
       {
@@ -406,9 +406,20 @@
         "title": "Dune: Part Two",
         "poster": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-        "rating": 8.146,
+        "rating": 8.143,
         "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
         "release_date": "2024-02-27",
+        "stream_url": null
+      },
+      {
+        "id": 755898,
+        "media_type": "movie",
+        "title": "War of the Worlds",
+        "poster": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
+        "rating": 4.04,
+        "overview": "Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.",
+        "release_date": "2025-07-29",
         "stream_url": null
       },
       {
@@ -423,23 +434,12 @@
         "stream_url": null
       },
       {
-        "id": 755898,
-        "media_type": "movie",
-        "title": "War of the Worlds",
-        "poster": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
-        "rating": 4.039,
-        "overview": "Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.",
-        "release_date": "2025-07-29",
-        "stream_url": null
-      },
-      {
         "id": 1765072,
         "media_type": "movie",
         "title": "You Can See Everything",
         "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-        "rating": 8.3,
+        "rating": 8.311,
         "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
         "release_date": "2026-10-16",
         "stream_url": null
@@ -452,7 +452,7 @@
         "title": "Recep Ivedik 8 - Part 1: On Tab",
         "poster": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
-        "rating": 4.7,
+        "rating": 5.143,
         "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
         "release_date": "2026-12-11",
         "stream_url": null
@@ -462,21 +462,21 @@
         "media_type": "movie",
         "title": "Avengers: Doomsday",
         "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-        "rating": 7.9,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "rating": 7.7,
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
         "release_date": "2026-12-15",
         "stream_url": null
       },
       {
-        "id": 1301248,
+        "id": 1170608,
         "media_type": "movie",
-        "title": "Between 2 Families",
-        "poster": "https://image.tmdb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
-        "rating": 6.8,
-        "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-        "release_date": "2026-12-03",
+        "title": "Dune: Part Three",
+        "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+        "rating": 5.7,
+        "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+        "release_date": "2026-12-15",
         "stream_url": null
       },
       {
@@ -485,7 +485,7 @@
         "title": "Clayface",
         "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-        "rating": 7.7,
+        "rating": 7.714,
         "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
         "release_date": "2026-10-19",
         "stream_url": null
@@ -495,21 +495,10 @@
         "media_type": "movie",
         "title": "Spider-Man: Brand New Day",
         "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-        "rating": 8.4,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+        "rating": 8.42,
         "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
         "release_date": "2026-07-29",
-        "stream_url": null
-      },
-      {
-        "id": 1300968,
-        "media_type": "movie",
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-        "rating": 7.6,
-        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-        "release_date": "2026-11-18",
         "stream_url": null
       },
       {
@@ -518,20 +507,31 @@
         "title": "Bad Day",
         "poster": "https://image.tmdb.org/t/p/w500/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-        "rating": 6.183,
+        "rating": 6.093,
         "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
         "release_date": "2026-12-11",
         "stream_url": null
       },
       {
-        "id": 1170608,
+        "id": 1301248,
         "media_type": "movie",
-        "title": "Dune: Part Three",
-        "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-        "rating": 5.484,
-        "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-        "release_date": "2026-12-15",
+        "title": "Between 2 Families",
+        "poster": "https://image.tmdb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+        "rating": 6.909,
+        "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+        "release_date": "2026-12-03",
+        "stream_url": null
+      },
+      {
+        "id": 1300968,
+        "media_type": "movie",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+        "rating": 7.604,
+        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+        "release_date": "2026-11-18",
         "stream_url": null
       },
       {
@@ -540,7 +540,7 @@
         "title": "How to Rob a Bank",
         "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-        "rating": 6.637,
+        "rating": 6.7,
         "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
         "release_date": "2026-11-10",
         "stream_url": null
@@ -551,7 +551,7 @@
         "title": "Wildwood",
         "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-        "rating": 8.291,
+        "rating": 8.28,
         "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
         "release_date": "2026-10-22",
         "stream_url": null
@@ -562,7 +562,7 @@
         "title": "The Man with the Bag",
         "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-        "rating": 6.556,
+        "rating": 6.567,
         "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
         "release_date": "2026-12-02",
         "stream_url": null
@@ -584,7 +584,7 @@
         "title": "Proxies",
         "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-        "rating": 8.0,
+        "rating": 8.025,
         "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
         "release_date": "2026-12-11",
         "stream_url": null
@@ -595,7 +595,7 @@
         "title": "Dune: Part Two",
         "poster": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-        "rating": 8.146,
+        "rating": 8.1,
         "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
         "release_date": "2024-02-27",
         "stream_url": null
@@ -628,7 +628,7 @@
         "title": "Dune",
         "poster": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
-        "rating": 7.788,
+        "rating": 7.8,
         "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
         "release_date": "2021-09-15",
         "stream_url": null
@@ -650,20 +650,20 @@
         "title": "Ghost Soldier",
         "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-        "rating": 8.429,
+        "rating": 8.347,
         "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
         "release_date": "2026-11-04",
         "stream_url": null
       },
       {
-        "id": 858035,
+        "id": 1058424,
         "media_type": "movie",
-        "title": "Klara and the Sun",
-        "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
-        "rating": 6.106,
-        "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-        "release_date": "2026-10-21",
+        "title": "Hope",
+        "poster": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+        "rating": 7.089,
+        "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+        "release_date": "2026-07-15",
         "stream_url": null
       }
     ],
@@ -674,7 +674,7 @@
         "title": "Batman: Knightfall Part 1: Knightfall",
         "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
-        "rating": 9.0,
+        "rating": 8.982,
         "overview": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
         "release_date": "2026-06-23",
         "stream_url": null
@@ -685,7 +685,7 @@
         "title": "Avatar Aang: The Last Airbender",
         "poster": "https://image.tmdb.org/t/p/w500/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-        "rating": 8.908,
+        "rating": 8.903,
         "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
         "release_date": "2026-07-24",
         "stream_url": null
@@ -696,7 +696,7 @@
         "title": "Swapped",
         "poster": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
-        "rating": 8.81,
+        "rating": 8.808,
         "overview": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
         "release_date": "2026-05-01",
         "stream_url": null
@@ -762,7 +762,7 @@
         "title": "Project Hail Mary",
         "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
-        "rating": 8.602,
+        "rating": 8.601,
         "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
         "release_date": "2026-03-15",
         "stream_url": null
@@ -784,7 +784,7 @@
         "title": "The Godfather Part II",
         "poster": "https://image.tmdb.org/t/p/w500/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
-        "rating": 8.574,
+        "rating": 8.575,
         "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
         "release_date": "1974-12-20",
         "stream_url": null
@@ -806,7 +806,7 @@
         "title": "Chainsaw Man - The Movie: Reze Arc",
         "poster": "https://image.tmdb.org/t/p/w500/jRCu8F0nypHTj9O2ofVZ42FcPER.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
-        "rating": 8.555,
+        "rating": 8.552,
         "overview": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
         "release_date": "2025-09-19",
         "stream_url": null
@@ -817,31 +817,9 @@
         "title": "The Dark Knight",
         "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
-        "rating": 8.5,
+        "rating": 8.542,
         "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
         "release_date": "2008-07-16",
-        "stream_url": null
-      },
-      {
-        "id": 936075,
-        "media_type": "movie",
-        "title": "Michael",
-        "poster": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-        "rating": 8.533,
-        "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
-        "release_date": "2026-04-22",
-        "stream_url": null
-      },
-      {
-        "id": 129,
-        "media_type": "movie",
-        "title": "Spirited Away",
-        "poster": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
-        "rating": 8.537,
-        "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
-        "release_date": "2001-07-20",
         "stream_url": null
       },
       {
@@ -853,6 +831,28 @@
         "rating": 8.541,
         "overview": "14-year-old Elias increasingly feels like an outsider in his village. When he meets his new neighbour of the same age, Alexander, Elias is confronted with his burgeoning sexuality.",
         "release_date": "2024-10-26",
+        "stream_url": null
+      },
+      {
+        "id": 129,
+        "media_type": "movie",
+        "title": "Spirited Away",
+        "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+        "rating": 8.5,
+        "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+        "release_date": "2001-07-20",
+        "stream_url": null
+      },
+      {
+        "id": 936075,
+        "media_type": "movie",
+        "title": "Michael",
+        "poster": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+        "rating": 8.532,
+        "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
+        "release_date": "2026-04-22",
         "stream_url": null
       },
       {
@@ -893,25 +893,36 @@
   "series": {
     "trending": [
       {
-        "id": 256726,
-        "media_type": "tv",
-        "title": "Tantara",
-        "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-        "rating": 6.333,
-        "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-        "release_date": "2026-12-11",
-        "stream_url": null
-      },
-      {
         "id": 64840,
         "media_type": "tv",
         "title": "Signal",
         "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-        "rating": 8.147,
+        "rating": 8.115,
         "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
         "release_date": "2016-01-22",
+        "stream_url": null
+      },
+      {
+        "id": 256726,
+        "media_type": "tv",
+        "title": "Tantara",
+        "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+        "rating": 6.3,
+        "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+        "release_date": "2026-12-11",
+        "stream_url": null
+      },
+      {
+        "id": 337372,
+        "media_type": "tv",
+        "title": "Esref Tek",
+        "poster": "https://image.tmdb.org/t/p/w500/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+        "rating": 8.75,
+        "overview": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+        "release_date": "2026-12-15",
         "stream_url": null
       },
       {
@@ -920,53 +931,9 @@
         "title": "Dexter: Resurrection",
         "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-        "rating": 8.5,
+        "rating": 8.546,
         "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
         "release_date": "2025-07-13",
-        "stream_url": null
-      },
-      {
-        "id": 224377,
-        "media_type": "tv",
-        "title": "Harry Potter",
-        "poster": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/ljHhF10FBVgn6QmCj6FlGmUzmyP.jpg",
-        "rating": 0.0,
-        "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
-        "release_date": "2026-12-25",
-        "stream_url": null
-      },
-      {
-        "id": 270596,
-        "media_type": "tv",
-        "title": "The Murder of JonBenét Ramsey",
-        "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
-        "rating": 7.375,
-        "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
-        "release_date": "2026-12-10",
-        "stream_url": null
-      },
-      {
-        "id": 258862,
-        "media_type": "tv",
-        "title": "Sacred Jewel",
-        "poster": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
-        "rating": 6.5,
-        "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
-        "release_date": "2026-12-05",
-        "stream_url": null
-      },
-      {
-        "id": 103540,
-        "media_type": "tv",
-        "title": "Percy Jackson and the Olympians",
-        "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-        "rating": 7.267,
-        "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
-        "release_date": "2023-12-19",
         "stream_url": null
       },
       {
@@ -981,14 +948,47 @@
         "stream_url": null
       },
       {
-        "id": 250670,
+        "id": 270596,
         "media_type": "tv",
-        "title": "Maxton Hall – The World Between Us",
-        "poster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-        "rating": 8.272,
-        "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-        "release_date": "2024-05-09",
+        "title": "The Murder of JonBenét Ramsey",
+        "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+        "rating": 7.471,
+        "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+        "release_date": "2026-12-10",
+        "stream_url": null
+      },
+      {
+        "id": 103540,
+        "media_type": "tv",
+        "title": "Percy Jackson and the Olympians",
+        "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+        "rating": 7.274,
+        "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+        "release_date": "2023-12-19",
+        "stream_url": null
+      },
+      {
+        "id": 231620,
+        "media_type": "tv",
+        "title": "Natural High",
+        "poster": "https://image.tmdb.org/t/p/w500/oC2MuEWxnLVTyYw70XoK2HFf7nW.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
+        "rating": 6.7,
+        "overview": "Come and join Shen Teng and his friends as they step away from the bustling crowded cities and reconnect with the beautiful wild nature.",
+        "release_date": "2023-08-13",
+        "stream_url": null
+      },
+      {
+        "id": 224377,
+        "media_type": "tv",
+        "title": "Harry Potter",
+        "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
+        "rating": 0.0,
+        "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+        "release_date": "2026-12-25",
         "stream_url": null
       },
       {
@@ -997,20 +997,20 @@
         "title": "The Body",
         "poster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
-        "rating": 8.0,
+        "rating": 8.032,
         "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
         "release_date": "2026-11-11",
         "stream_url": null
       },
       {
-        "id": 171802,
+        "id": 258862,
         "media_type": "tv",
-        "title": "Blade Runner 2099",
-        "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-        "rating": 6.396,
-        "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-        "release_date": "2026-11-24",
+        "title": "Sacred Jewel",
+        "poster": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+        "rating": 6.5,
+        "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+        "release_date": "2026-12-05",
         "stream_url": null
       },
       {
@@ -1019,31 +1019,42 @@
         "title": "Tulsa King",
         "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-        "rating": 8.3,
+        "rating": 8.319,
         "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
         "release_date": "2022-11-13",
         "stream_url": null
       },
       {
-        "id": 255834,
+        "id": 336108,
         "media_type": "tv",
-        "title": "Garfield",
-        "poster": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
-        "rating": 10.0,
-        "overview": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
-        "release_date": "2026-12-11",
+        "title": "Grifters",
+        "poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+        "rating": 5.4,
+        "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+        "release_date": "2026-12-09",
         "stream_url": null
       },
       {
-        "id": 72748,
+        "id": 250670,
         "media_type": "tv",
-        "title": "Strike",
-        "poster": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
-        "rating": 7.3,
-        "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-        "release_date": "2017-08-27",
+        "title": "Maxton Hall – The World Between Us",
+        "poster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+        "rating": 8.275,
+        "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+        "release_date": "2024-05-09",
+        "stream_url": null
+      },
+      {
+        "id": 220542,
+        "media_type": "tv",
+        "title": "The Apothecary Diaries",
+        "poster": "https://image.tmdb.org/t/p/w500/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+        "rating": 8.674,
+        "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
+        "release_date": "2023-10-22",
         "stream_url": null
       },
       {
@@ -1058,47 +1069,25 @@
         "stream_url": null
       },
       {
-        "id": 336108,
+        "id": 72748,
         "media_type": "tv",
-        "title": "Grifters",
-        "poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
-        "rating": 5.875,
-        "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
-        "release_date": "2026-12-09",
+        "title": "Strike",
+        "poster": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
+        "rating": 7.3,
+        "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+        "release_date": "2017-08-27",
         "stream_url": null
       },
       {
-        "id": 73223,
+        "id": 171802,
         "media_type": "tv",
-        "title": "Black Clover",
-        "poster": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-        "rating": 8.5,
-        "overview": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
-        "release_date": "2017-10-03",
-        "stream_url": null
-      },
-      {
-        "id": 257161,
-        "media_type": "tv",
-        "title": "Amazing Night",
-        "poster": "https://image.tmdb.org/t/p/w500/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
-        "rating": 6.1,
-        "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
-        "release_date": "2024-06-28",
-        "stream_url": null
-      },
-      {
-        "id": 85077,
-        "media_type": "tv",
-        "title": "The Chosen",
-        "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-        "rating": 8.873,
-        "overview": "The life of Christ through the eyes of those who encountered him.",
-        "release_date": "2019-04-21",
+        "title": "Blade Runner 2099",
+        "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+        "rating": 6.4,
+        "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
+        "release_date": "2026-11-24",
         "stream_url": null
       },
       {
@@ -1111,6 +1100,17 @@
         "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
         "release_date": "2026-11-12",
         "stream_url": null
+      },
+      {
+        "id": 213375,
+        "media_type": "tv",
+        "title": "VisionQuest",
+        "poster": "https://image.tmdb.org/t/p/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+        "rating": 8.1,
+        "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+        "release_date": "2026-10-13",
+        "stream_url": null
       }
     ],
     "popular": [
@@ -1120,7 +1120,7 @@
         "title": "Law & Order: Special Victims Unit",
         "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-        "rating": 8.0,
+        "rating": 7.96,
         "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
         "release_date": "1999-09-20",
         "stream_url": null
@@ -1131,7 +1131,7 @@
         "title": "Running Man",
         "poster": "https://image.tmdb.org/t/p/w500/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
-        "rating": 8.1,
+        "rating": 8.095,
         "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
         "release_date": "2010-07-11",
         "stream_url": null
@@ -1153,9 +1153,20 @@
         "title": "NCIS",
         "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-        "rating": 7.6,
+        "rating": 7.602,
         "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
         "release_date": "2003-09-23",
+        "stream_url": null
+      },
+      {
+        "id": 2261,
+        "media_type": "tv",
+        "title": "The Tonight Show Starring Johnny Carson",
+        "poster": "https://image.tmdb.org/t/p/w500/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg",
+        "rating": 7.418,
+        "overview": "The Tonight Show Starring Johnny Carson is a talk show hosted by Johnny Carson under The Tonight Show franchise from 1962 to 1992. It originally aired during late-night. For its first ten years, Carson's Tonight Show was based in New York City with occasional trips to Burbank, California; in May 1972, the show moved permanently to Burbank, California. In 2002, The Tonight Show Starring Johnny Carson was ranked #12 on TV Guide's 50 Greatest TV Shows of All Time.",
+        "release_date": "1962-10-01",
         "stream_url": null
       },
       {
@@ -1181,17 +1192,6 @@
         "stream_url": null
       },
       {
-        "id": 2261,
-        "media_type": "tv",
-        "title": "The Tonight Show Starring Johnny Carson",
-        "poster": "https://image.tmdb.org/t/p/w500/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg",
-        "rating": 7.418,
-        "overview": "The Tonight Show Starring Johnny Carson is a talk show hosted by Johnny Carson under The Tonight Show franchise from 1962 to 1992. It originally aired during late-night. For its first ten years, Carson's Tonight Show was based in New York City with occasional trips to Burbank, California; in May 1972, the show moved permanently to Burbank, California. In 2002, The Tonight Show Starring Johnny Carson was ranked #12 on TV Guide's 50 Greatest TV Shows of All Time.",
-        "release_date": "1962-10-01",
-        "stream_url": null
-      },
-      {
         "id": 2224,
         "media_type": "tv",
         "title": "The Daily Show",
@@ -1208,7 +1208,7 @@
         "title": "Doraemon",
         "poster": "https://image.tmdb.org/t/p/w500/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
-        "rating": 8.063,
+        "rating": 8.059,
         "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
         "release_date": "2005-04-22",
         "stream_url": null
@@ -1222,17 +1222,6 @@
         "rating": 6.745,
         "overview": "German daily news program, the oldest still existing program on German television.",
         "release_date": "1952-12-26",
-        "stream_url": null
-      },
-      {
-        "id": 66732,
-        "media_type": "tv",
-        "title": "Stranger Things",
-        "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
-        "rating": 8.536,
-        "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
-        "release_date": "2016-07-15",
         "stream_url": null
       },
       {
@@ -1258,47 +1247,14 @@
         "stream_url": null
       },
       {
-        "id": 63770,
+        "id": 2661,
         "media_type": "tv",
-        "title": "The Late Show with Stephen Colbert",
-        "poster": "https://image.tmdb.org/t/p/w500/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/gMMnf8VRg3Z98WaFmOLr9Jk8pIs.jpg",
-        "rating": 6.103,
-        "overview": "Stephen Colbert brings his signature satire and comedy to The Late Show with Stephen Colbert, the #1 show in late night, where he talks with an eclectic mix of guests about what is new and relevant in the worlds of politics, entertainment, business, music, technology, and more. Featuring bandleader Jon Batiste with his band Stay Human, the Emmy Award-nominated show is broadcast from the historic Ed Sullivan Theater.",
-        "release_date": "2015-09-08",
-        "stream_url": null
-      },
-      {
-        "id": 549,
-        "media_type": "tv",
-        "title": "Law & Order",
-        "poster": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
-        "rating": 7.3,
-        "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
-        "release_date": "1990-09-13",
-        "stream_url": null
-      },
-      {
-        "id": 45789,
-        "media_type": "tv",
-        "title": "Sturm der Liebe",
-        "poster": "https://image.tmdb.org/t/p/w500/jfFNydakwvbeACEwSd2Gh8UWtba.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/kGxPVyra9Lvf5tPmTXnMEBpwOip.jpg",
-        "rating": 6.0,
-        "overview": "These are the stories of relationships taking place in the fictional five-star hotel Fürstenhof, located in Feldkirchen-Westerham near Rosenheim with the plot revolving around members of the family room area, the hotel owners, and employees.",
-        "release_date": "2005-09-26",
-        "stream_url": null
-      },
-      {
-        "id": 1402,
-        "media_type": "tv",
-        "title": "The Walking Dead",
-        "poster": "https://image.tmdb.org/t/p/w500/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
-        "rating": 8.076,
-        "overview": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
-        "release_date": "2010-10-31",
+        "title": "Kamen Rider",
+        "poster": "https://image.tmdb.org/t/p/w500/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
+        "rating": 6.442,
+        "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
+        "release_date": "1971-04-03",
         "stream_url": null
       },
       {
@@ -1313,25 +1269,69 @@
         "stream_url": null
       },
       {
-        "id": 2661,
+        "id": 63770,
         "media_type": "tv",
-        "title": "Kamen Rider",
-        "poster": "https://image.tmdb.org/t/p/w500/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
-        "rating": 6.442,
-        "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
-        "release_date": "1971-04-03",
+        "title": "The Late Show with Stephen Colbert",
+        "poster": "https://image.tmdb.org/t/p/w500/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/gMMnf8VRg3Z98WaFmOLr9Jk8pIs.jpg",
+        "rating": 6.1,
+        "overview": "Stephen Colbert brings his signature satire and comedy to The Late Show with Stephen Colbert, the #1 show in late night, where he talks with an eclectic mix of guests about what is new and relevant in the worlds of politics, entertainment, business, music, technology, and more. Featuring bandleader Jon Batiste with his band Stay Human, the Emmy Award-nominated show is broadcast from the historic Ed Sullivan Theater.",
+        "release_date": "2015-09-08",
         "stream_url": null
       },
       {
-        "id": 1434,
+        "id": 45789,
         "media_type": "tv",
-        "title": "Family Guy",
-        "poster": "https://image.tmdb.org/t/p/w500/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
-        "rating": 7.418,
-        "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
-        "release_date": "1999-01-31",
+        "title": "Sturm der Liebe",
+        "poster": "https://image.tmdb.org/t/p/w500/jfFNydakwvbeACEwSd2Gh8UWtba.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/kGxPVyra9Lvf5tPmTXnMEBpwOip.jpg",
+        "rating": 6.0,
+        "overview": "These are the stories of relationships taking place in the fictional five-star hotel Fürstenhof, located in Feldkirchen-Westerham near Rosenheim with the plot revolving around members of the family room area, the hotel owners, and employees.",
+        "release_date": "2005-09-26",
+        "stream_url": null
+      },
+      {
+        "id": 11890,
+        "media_type": "tv",
+        "title": "Goede Tijden, Slechte Tijden",
+        "poster": "https://image.tmdb.org/t/p/w500/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg",
+        "rating": 4.75,
+        "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
+        "release_date": "1990-10-01",
+        "stream_url": null
+      },
+      {
+        "id": 549,
+        "media_type": "tv",
+        "title": "Law & Order",
+        "poster": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+        "rating": 7.3,
+        "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
+        "release_date": "1990-09-13",
+        "stream_url": null
+      },
+      {
+        "id": 14424,
+        "media_type": "tv",
+        "title": "Young Hearts",
+        "poster": "https://image.tmdb.org/t/p/w500/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7Vpk75SxS86Ai7o2iilJUz5rx4x.jpg",
+        "rating": 6.291,
+        "overview": "Malhação is a Brazilian television series for the teenage audience. The soap started in 1995, and was set in a fictional Gym Club called Malhação on Barra da Tijuca, Rio de Janeiro. Through the years the location varied slightly. Although the name of the soap remains the same, it is now set in the Múltipla Escolha High School.",
+        "release_date": "1995-04-24",
+        "stream_url": null
+      },
+      {
+        "id": 291,
+        "media_type": "tv",
+        "title": "Coronation Street",
+        "poster": "https://image.tmdb.org/t/p/w500/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg",
+        "rating": 5.268,
+        "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
+        "release_date": "1960-12-09",
         "stream_url": null
       }
     ],
@@ -1430,7 +1430,7 @@
         "title": "Sesame Street",
         "poster": "https://image.tmdb.org/t/p/w500/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
-        "rating": 7.149,
+        "rating": 7.151,
         "overview": "On a special inner city street, the inhabitants—human and muppet—teach preschoolers basic educational and social concepts using comedy, cartoons, games, and songs.",
         "release_date": "1969-11-10",
         "stream_url": null
@@ -1458,6 +1458,17 @@
         "stream_url": null
       },
       {
+        "id": 2221,
+        "media_type": "tv",
+        "title": "The View",
+        "poster": "https://image.tmdb.org/t/p/w500/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
+        "rating": 4.275,
+        "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are all part of The View.",
+        "release_date": "1997-08-11",
+        "stream_url": null
+      },
+      {
         "id": 1489,
         "media_type": "tv",
         "title": "Jimmy Kimmel Live!",
@@ -1480,6 +1491,17 @@
         "stream_url": null
       },
       {
+        "id": 1900,
+        "media_type": "tv",
+        "title": "LIVE with Kelly and Mark",
+        "poster": "https://image.tmdb.org/t/p/w500/8eXDNLIhOGSoKCaIw9JJFNbnZ5x.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/eNjzPQsNNPd8zluKTpv7Axhk8p4.jpg",
+        "rating": 5.644,
+        "overview": "A morning talk show with A-list celebrity guests, top-notch performances and one-of-a-kind segments that are unrivaled on daytime television, plus spontaneous, hilarious and unpredictable talk.",
+        "release_date": "1988-09-05",
+        "stream_url": null
+      },
+      {
         "id": 67824,
         "media_type": "tv",
         "title": "Quotidien",
@@ -1496,7 +1518,7 @@
         "title": "The Voice",
         "poster": "https://image.tmdb.org/t/p/w500/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
-        "rating": 5.85,
+        "rating": 5.8,
         "overview": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
         "release_date": "2011-04-26",
         "stream_url": null
@@ -1513,17 +1535,6 @@
         "stream_url": null
       },
       {
-        "id": 80748,
-        "media_type": "tv",
-        "title": "FBI",
-        "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
-        "rating": 7.913,
-        "overview": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
-        "release_date": "2018-09-25",
-        "stream_url": null
-      },
-      {
         "id": 2527,
         "media_type": "tv",
         "title": "Emmerdale",
@@ -1535,25 +1546,14 @@
         "stream_url": null
       },
       {
-        "id": 55216,
+        "id": 80748,
         "media_type": "tv",
-        "title": "Scènes de ménages",
-        "poster": "https://image.tmdb.org/t/p/w500/3pWAyqQWXqIFrwrnrRCg0CkBIH5.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/pnTYmGcsJBgQyI6qB8wHyvbuHBW.jpg",
-        "rating": 5.8,
-        "overview": "Scènes de ménages depicts the daily lives of several couples from different generations, illustrating with humor their arguments, tender moments and little idiosyncrasies. Each episode is made up of short sketches, in which the characters exchange scathing retorts and funny situations.",
-        "release_date": "2009-11-09",
-        "stream_url": null
-      },
-      {
-        "id": 85077,
-        "media_type": "tv",
-        "title": "The Chosen",
-        "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-        "rating": 8.873,
-        "overview": "The life of Christ through the eyes of those who encountered him.",
-        "release_date": "2019-04-21",
+        "title": "FBI",
+        "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
+        "rating": 7.913,
+        "overview": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
+        "release_date": "2018-09-25",
         "stream_url": null
       }
     ],
@@ -1630,7 +1630,7 @@
         "title": "The Chosen",
         "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-        "rating": 8.872,
+        "rating": 8.873,
         "overview": "The life of Christ through the eyes of those who encountered him.",
         "release_date": "2019-04-21",
         "stream_url": null
@@ -1663,7 +1663,7 @@
         "title": "Off Campus",
         "poster": "https://image.tmdb.org/t/p/w500/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/cdD0InWMH4e6AxceQs93fQRYsfO.jpg",
-        "rating": 8.823,
+        "rating": 8.8,
         "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
         "release_date": "2026-05-13",
         "stream_url": null
@@ -1677,6 +1677,17 @@
         "rating": 8.809,
         "overview": "In Jeju, a spirited girl and a steadfast boy's island story blossoms into a lifelong tale of setbacks and triumphs — proving love endures across time.",
         "release_date": "2025-03-07",
+        "stream_url": null
+      },
+      {
+        "id": 279246,
+        "media_type": "tv",
+        "title": "The Remarried Empress",
+        "poster": "https://image.tmdb.org/t/p/w500/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
+        "rating": 8.814,
+        "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
+        "release_date": "2026-11-03",
         "stream_url": null
       },
       {
@@ -1696,20 +1707,9 @@
         "title": "Avatar: Seven Havens",
         "poster": "https://image.tmdb.org/t/p/w500/u62d0BPqsdv2TUDifcMmoePbHPL.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
-        "rating": 8.802,
+        "rating": 8.804,
         "overview": "In a world shattered by a devastating cataclysm, a young Earthbender discovers she's the new Avatar after Korra. But in this dangerous era, that title marks her as humanity's destroyer, not its savior. Hunted by both human and spirit enemies, she and her long-lost twin must uncover their mysterious origins and save the Seven Havens before civilization's last strongholds collapse.",
         "release_date": "2026-10-09",
-        "stream_url": null
-      },
-      {
-        "id": 279246,
-        "media_type": "tv",
-        "title": "The Remarried Empress",
-        "poster": "https://image.tmdb.org/t/p/w500/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
-        "rating": 8.803,
-        "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
-        "release_date": "2026-11-03",
         "stream_url": null
       },
       {
@@ -1762,7 +1762,7 @@
         "title": "One Piece",
         "poster": "https://image.tmdb.org/t/p/w500/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
-        "rating": 8.754,
+        "rating": 8.8,
         "overview": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
         "release_date": "1999-10-20",
         "stream_url": null
@@ -1773,7 +1773,7 @@
         "title": "Arcane",
         "poster": "https://image.tmdb.org/t/p/w500/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/5cvnxEHT3e39DvT6ARw4GNCFrB0.jpg",
-        "rating": 8.746,
+        "rating": 8.7,
         "overview": "Amid the stark discord of twin cities Piltover and Zaun, two sisters fight on rival sides of a war between magic technologies and clashing convictions.",
         "release_date": "2021-11-06",
         "stream_url": null
